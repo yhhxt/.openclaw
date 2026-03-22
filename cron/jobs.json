@@ -1,0 +1,269 @@
+{
+  "version": 1,
+  "jobs": [
+    {
+      "id": "367ba609-918a-44e4-805a-f2300ce6efa6",
+      "name": "tasker测试",
+      "enabled": true,
+      "createdAtMs": 1773064257632,
+      "updatedAtMs": 1774101007646,
+      "schedule": {
+        "kind": "cron",
+        "expr": "50 21 * * *"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "测试成功"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "last"
+      },
+      "state": {
+        "nextRunAtMs": 1774187400000,
+        "lastRunAtMs": 1774101000009,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 7637,
+        "lastDeliveryStatus": "unknown",
+        "consecutiveErrors": 6,
+        "lastError": "Delivering to Feishu requires target <chatId|user:openId|chat:chatId>"
+      }
+    },
+    {
+      "id": "9b73b5dd-42c3-42af-8cab-6cfc641654d5",
+      "name": "提醒洗澡",
+      "enabled": true,
+      "createdAtMs": 1773065349438,
+      "updatedAtMs": 1774101936096,
+      "schedule": {
+        "kind": "cron",
+        "expr": "5 22 * * *"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "洗澡啦！别赖床啦～"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "last",
+        "to": "user:ou_d0396227f8a4035ab2e2af53ec868085"
+      },
+      "state": {
+        "nextRunAtMs": 1774188300000,
+        "lastRunAtMs": 1774101900008,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 36088,
+        "lastDelivered": true,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 0
+      }
+    },
+    {
+      "id": "6bbe789b-60aa-45ea-80a3-310da66305fb",
+      "name": "提醒洗衣服",
+      "enabled": true,
+      "createdAtMs": 1773065864053,
+      "updatedAtMs": 1774102861944,
+      "schedule": {
+        "kind": "cron",
+        "expr": "20 22 * * *"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "洗衣服啦！别忘了哦～"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "last",
+        "to": "user:ou_d0396227f8a4035ab2e2af53ec868085"
+      },
+      "state": {
+        "nextRunAtMs": 1774189200000,
+        "lastRunAtMs": 1774102800008,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 61936,
+        "lastDelivered": true,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 2,
+        "lastError": "⚠️ ✉️ Message failed"
+      }
+    },
+    {
+      "id": "bba7ebae-5df6-4ba6-b4aa-f89b62047a03",
+      "name": "提醒洗衣服2",
+      "enabled": true,
+      "createdAtMs": 1773066393611,
+      "updatedAtMs": 1774103458568,
+      "schedule": {
+        "kind": "cron",
+        "expr": "30 22 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "洗衣服啦！别忘了哦～"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "feishu",
+        "to": "user:ou_d0396227f8a4035ab2e2af53ec868085",
+        "bestEffort": true
+      },
+      "state": {
+        "nextRunAtMs": 1774189800000,
+        "lastRunAtMs": 1774103400006,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 58562,
+        "lastDelivered": true,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 1,
+        "lastError": "⚠️ ✉️ Message failed"
+      }
+    },
+    {
+      "id": "9230954a-ad74-40d1-b103-46d4ba827c54",
+      "name": "测试消息",
+      "enabled": true,
+      "createdAtMs": 1773066949334,
+      "updatedAtMs": 1774104014180,
+      "schedule": {
+        "kind": "cron",
+        "expr": "40 22 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "测试成功！"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "feishu",
+        "to": "ou_d0396227f8a4035ab2e2af53ec868085"
+      },
+      "state": {
+        "nextRunAtMs": 1774190400000,
+        "lastRunAtMs": 1774104000009,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 14171,
+        "lastDelivered": false,
+        "lastDeliveryStatus": "not-delivered",
+        "consecutiveErrors": 0
+      }
+    },
+    {
+      "id": "9254b1e2-9060-41ca-8d6f-572eb45616d5",
+      "name": "提醒洗鞋",
+      "enabled": true,
+      "createdAtMs": 1773067105253,
+      "updatedAtMs": 1774104049294,
+      "schedule": {
+        "kind": "cron",
+        "expr": "40 22 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "洗鞋啦！鞋子都臭啦～"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "feishu",
+        "to": "ou_d0396227f8a4035ab2e2af53ec868085"
+      },
+      "state": {
+        "nextRunAtMs": 1774190400000,
+        "lastRunAtMs": 1774104014180,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 35114,
+        "lastDelivered": true,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 1,
+        "lastError": "⚠️ ✉️ Message failed"
+      }
+    },
+    {
+      "id": "9fafa9fb-96e2-4ffe-a06e-7772eb242eb4",
+      "name": "测试1037",
+      "enabled": true,
+      "createdAtMs": 1773067203960,
+      "updatedAtMs": 1774103848803,
+      "schedule": {
+        "kind": "cron",
+        "expr": "37 22 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "10点37分测试！"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "feishu",
+        "to": "ou_d0396227f8a4035ab2e2af53ec868085"
+      },
+      "state": {
+        "nextRunAtMs": 1774190220000,
+        "lastRunAtMs": 1774103820005,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 28798,
+        "lastDelivered": true,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 0
+      }
+    },
+    {
+      "id": "584255d1-2b7e-4a3a-990f-f5d8f4c19e14",
+      "name": "提醒睡觉",
+      "enabled": true,
+      "createdAtMs": 1773067400682,
+      "updatedAtMs": 1774105236836,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 23 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "睡觉啦！别熬夜啦～"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "feishu",
+        "to": "ou_d0396227f8a4035ab2e2af53ec868085"
+      },
+      "state": {
+        "nextRunAtMs": 1774191600000,
+        "lastRunAtMs": 1774105200009,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 36827,
+        "lastDelivered": true,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 0
+      }
+    }
+  ]
+}

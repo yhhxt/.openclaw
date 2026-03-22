@@ -1,0 +1,26 @@
+# Credentials & secrets
+credentials/
+identity/
+
+# Backup files
+*.json.bak*
+*.bak
+
+# Logs
+logs/
+
+# Database
+memory/*.sqlite
+
+# Node_modules
+extensions/*/node_modules/
+
+# OS files
+.DS_Store
+
+# Agents sessions (may contain sensitive data)
+agents/
+
+# Cron runs (optional, may contain sensitive data)
+cron/runs/
+openclaw.json
