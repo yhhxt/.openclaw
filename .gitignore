@@ -23,4 +23,3 @@ agents/
 
 # Cron runs (optional, may contain sensitive data)
 cron/runs/
-openclaw.json
